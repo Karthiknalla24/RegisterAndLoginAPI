@@ -1,0 +1,6 @@
+@RegisterAndLoginAPI_HostAddress = http://localhost:5276
+
+GET {{RegisterAndLoginAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
